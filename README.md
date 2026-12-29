@@ -23,6 +23,13 @@ A finance-safety prototype exploring secure payment verification.
 
 *Demo prototype — not connected to real banking or UPI systems.*
 
+👁️ VeilOps (Smart Observe)
+A smart observability project focused on improving system visibility, monitoring, and operational awareness.
+- Designed to provide a clearer view of system health and activity.
+- Explores intelligent monitoring and anomaly detection.
+- Aims to simplify the understanding of system events and performance trends.
+- Focuses on building reliable, scalable observability solutions.
+
 ## 🛠️ Technologies & Tools
 
 **Languages**
