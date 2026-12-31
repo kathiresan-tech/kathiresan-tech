@@ -23,7 +23,8 @@ A finance-safety prototype exploring secure payment verification.
 
 *Demo prototype — not connected to real banking or UPI systems.*
 
-
+### 🛡️ [Smart Observe (VeilOps)](https://github.com/kathiresan-tech/smart-observe)
+A privacy-first observability platform with a dashboard and telemetry services.
 
 ## 🛠️ Technologies & Tools
 
